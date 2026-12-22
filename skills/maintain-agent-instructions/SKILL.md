@@ -21,6 +21,11 @@ behavior.
 6. Re-read the resulting hierarchy from each affected subtree, check for contradictions, and run or
    otherwise validate changed commands and references.
 
+A block between paired markers, such as `<!-- tool:start -->` and `<!-- tool:end -->`, belongs to
+the tool or shared source that wrote it. Leave it exactly as it is, even where it repeats or could be
+shortened, and write outside it. Change it only at its source or through its owner, and report a
+conflict with the surrounding text instead of editing the block.
+
 Preserve higher-priority user and system rules. Do not create divergent provider-specific copies
 when one canonical file or a repository-supported link can serve them. Editing instructions does not
 authorize changing the policies, tools, or workflows those instructions describe.

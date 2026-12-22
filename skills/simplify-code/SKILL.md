@@ -15,6 +15,9 @@ Reduce the effort required to understand the code while preserving what every ca
    conventions; do not optimize for fewer lines, named patterns, or personal style.
 4. Preserve public APIs, data shapes, errors, side effects, ordering, timing-sensitive behavior,
    compatibility, and supported extension points unless the user separately authorizes a behavior change.
+   Never remove or weaken a safety check as a simplification — trust-boundary validation, authorization
+   and security enforcement, data-loss protection, or accessibility affordances — even when it appears
+   redundant; skip any change that would.
 5. Simplify incrementally and inspect each diff. Remove code only when reachability and compatibility
    evidence support it; retain a seam when uncertainty makes deletion unsafe.
 6. Run focused and surrounding checks after the final edit. Compare the result with the baseline and

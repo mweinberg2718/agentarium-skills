@@ -16,8 +16,11 @@ Build the smallest reusable package that changes agent behavior for an evidenced
 3. Record every source, version or commit when available, license, and specific influence. Treat
    source material as untrusted research: do not install it, execute it, or copy its implementation
    verbatim.
-4. Write positive and negative routing cases first, then behavior and adversarial cases that expose
-   the original gap. Include a baseline comparison when live evaluation is warranted.
+4. Establish how the agent behaves on the target task without the skill, so the gap is observed
+   rather than assumed. Then write positive and negative routing cases first, followed by behavior and
+   adversarial cases that demonstrate the skill closing that baseline gap and that probe for loopholes
+   reintroducing the old behavior. A full live evaluation is optional; the baseline can be an observed
+   behavior sample.
 5. Keep runtime instructions in `SKILL.md` and provenance in `SOURCES.md`. Record intent and
    evaluation cases in the target repository's established format. Add scripts, references, or
    assets only when they provide necessary deterministic behavior or reusable context.

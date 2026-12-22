@@ -1,7 +1,7 @@
 # Sources and provenance
 
 - Every `ce-retune`, MIT:
-  <https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-retune/SKILL.md>
+  <https://github.com/EveryInc/compound-engineering-plugin/blob/0e758b60b35cec165470443fde5acf60db8bdae9/skills/ce-retune/SKILL.md>
   - Influenced build-to-build comparison, measurement before editing, failure clustering, and
     iterative retuning.
 - Original design notes:

@@ -1,0 +1,22 @@
+# Rolling native macOS engineering baseline. Review before applying.
+brew "git"
+brew "gh"
+brew "uv"
+brew "fnm"
+brew "ripgrep"
+brew "fd"
+brew "bat"
+brew "fzf"
+brew "jq"
+brew "zoxide"
+brew "eza"
+brew "just"
+brew "starship"
+
+cask "visual-studio-code"
+cask "font-jetbrains-mono-nerd-font"
+
+# A container runtime is not in the baseline, because who licenses it differs. On a Mac you own,
+# Docker Desktop is the usual choice: remove the "# " in front of the next line. On a Mac an
+# employer manages, the employer chooses the runtime, and this line stays as it is.
+# cask "docker-desktop"
