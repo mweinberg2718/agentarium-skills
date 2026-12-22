@@ -1,6 +1,6 @@
 # Parity checklist: engineering layer
 
-**Last reviewed:** 2026-12-21
+**Last reviewed:** 2026-12-22
 
 This list says what a Mac needs in order to work like a Windows engineering workstation that is
 set up the same way: the same tools, the same folder layout, and the same coding agents with the
@@ -59,7 +59,6 @@ credential file. A row whose path is not named comes out as `MANUAL-CHECK`.
 | MAC-1 | Machine | An operating system that still gets security updates | a supported Windows 11 build | one of the three newest macOS releases; raise the number here each autumn | employer | `sw_vers -productVersion` major version >= 15 | | |
 | LAY-1 | Layout | Repositories live in one local folder | a `Code` folder under one development root | `~/Code` | owner | `test -d ~/Code` | | |
 | LAY-2 | Layout | No repository folder is inside a synced folder | the development root is outside every synced folder | `~/Code`, and any other repository folder named by the owner, is outside iCloud Drive, OneDrive, Dropbox, Google Drive, and Box | owner | inspect the real paths of `~/Code` and any other repository roots; none lies under a synced folder | | |
-| LAY-3 | Layout | A coordination board for the agents | a `Board` folder beside `Code`, with one folder per repository | `~/Board`, outside every repository and every synced folder | owner | `test -d ~/Board`, not inside a Git working tree, and not under a synced folder | | |
 
 ## Shell and packages
 
@@ -210,7 +209,7 @@ Until a skill does this on the Mac, it is done by hand.
   version.
 - Check whether a newer version of the skills' source has been written down. If so, copy the
   changed skills again and compare the installed copies with that source.
-- Close finished posts on the board, and remove worktrees whose work is merged.
+- Remove worktrees whose work is merged.
 
 **Every month**
 

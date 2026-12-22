@@ -9,9 +9,12 @@
   <https://code.claude.com/docs/en/agent-teams>
   - Separate file ownership, locked task claims, small teams, and status that can lag.
 - Original design notes:
-  - Defined the board of posts, alerts that inform without instructing, the handling of overlaps
-    and shared checkouts, and claims that only one agent can win. Small local tests with models
-    from several families shaped the wording; they are not evaluation evidence.
+  - Defined live ground-truth coordination checks (running/waiting agents, worktrees, unmerged and
+    uncommitted branches, open and recently merged pull requests, and live target checks for shared
+    effects), alerts that restrain without instructing, isolated worktree rules for editing tasks,
+    a no-worktree default for read-only reviews, and atomic claims that only one agent can win.
+    Small local tests with models from several families and a 2026-12-22 multi-provider workflow
+    audit shaped the wording; they are not evaluation evidence.
 
 This skill is an original synthesis; no upstream examples, text, scripts, or implementation is
 vendored.

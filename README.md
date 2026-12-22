@@ -87,7 +87,7 @@ referenced material under its own terms; this license does not relicense those e
 | [converge-review](skills/converge-review/SKILL.md) | Cycle an independent reviewer and the author until a round raises nothing worth changing. |
 | [resolve-review-feedback](skills/resolve-review-feedback/SKILL.md) | Classify, resolve, decline, document, and verify review feedback. |
 | [triage-work](skills/triage-work/SKILL.md) | Triage issue queues without coupling the library to one tracker. |
-| [coordinate-agents](skills/coordinate-agents/SKILL.md) | Share active work among several agents through posts and alerts, and respect overlaps. |
+| [coordinate-agents](skills/coordinate-agents/SKILL.md) | Coordinate active work from live repository state and alerts, respect overlaps, and choose a fitting multi-agent pattern. |
 | [maintain-agent-instructions](skills/maintain-agent-instructions/SKILL.md) | Keep agent instructions concise, hierarchical, and nonduplicative. |
 | [author-skill](skills/author-skill/SKILL.md) | Author skills from observed needs and baseline behavioral evidence. |
 | [scan-skill-security](skills/scan-skill-security/SKILL.md) | Inspect skills for executable, dependency, injection, and exfiltration risks. |
