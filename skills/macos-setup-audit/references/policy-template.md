@@ -1,6 +1,6 @@
 # Shared agent policy for a managed Mac (template)
 
-**Version:** v6-mac.1 (2026-12-22), adapted from the home policy v6.
+**Version:** v7-mac.1 (2026-12-27), adapted from the home policy v7.
 
 This is the text that tells every coding agent on a company-managed Mac how to work. It is the
 home policy with its machine section replaced and a set of work rules added. Nothing in it names
@@ -24,10 +24,10 @@ runbook is, do not belong in the block. Keep them in the record that stays on th
 
 ## The block
 
-<!-- agentarium:shared-policy v6-mac.1 -->
-## Shared agent policy (v6-mac.1)
+<!-- agentarium:shared-policy v7-mac.1 -->
+## Shared agent policy (v7-mac.1)
 
-This block is identical for every provider on this Mac. It is the home policy v6, adapted for a
+This block is identical for every provider on this Mac. It is the home policy v7, adapted for a
 computer that an employer manages. The employer's instructions win over it, wherever they are
 written, and so do a repository's own instructions.
 
@@ -61,12 +61,18 @@ written, and so do a repository's own instructions.
 - **Branches:** before editing tracked files on the default branch, switch to a descriptive branch.
   Never commit to the default branch without explicit instruction.
 - **Plans:** for substantial work, write the plan with `plan-work` and check it with `review-plan`
-  before executing it. Resolve blockers first.
+  before executing it. Resolve blockers first. Cap `review-plan` at two rounds: stop after round
+  one once no blockers remain (advisory edits do not trigger round two); if blockers remain after
+  round two, stop and hand off to the user.
 - **Commits:** after each cohesive, verified change, run `prepare-commit`. Stage only the files that
   belong to the change.
 - **Reviews:** when a plan or a substantial multi-commit branch is finished, run `prepare-pr` to
   open or update a draft pull request, then run `converge-review` on it. Use a reviewer from a
-  different model family when one is available and permitted.
+  different model family when one is available and permitted; a faster cross-family tier may be
+  used for round two and later confirmations and for docs-only pull requests. Treat reviewer
+  findings as hypotheses to verify rather than accepting them reflexively: default to fixing
+  material (Critical, High, Medium) defects, and decline or defer Nit and non-material Low findings
+  with stated reasons.
 - **Sign-off:** never mark a pull request ready, merge, force-push, or push tags without the user's
   decision. Stop after the review converges or pauses, and report the findings and checks.
 - **Exceptions:** skip commits and pull requests for read-only tasks, disposable prototypes, or when
@@ -152,12 +158,12 @@ workstation state using `coordinate-agents`.
   the code cannot show. Use plain ASCII in code and comments.
 <!-- /agentarium:shared-policy -->
 
-## How it differs from the home policy v6
+## How it differs from the home policy v7
 
-Every rule of v6 is kept, adapted, or dropped here, so that the next policy version can be carried
+Every rule of v7 is kept, adapted, or dropped here, so that the next policy version can be carried
 over rule by rule. "Kept" means the text is identical.
 
-| v6 | Here | Reason |
+| v7 | Here | Reason |
 | --- | --- | --- |
 | Opening sentence: identical for every provider; a repository's instructions win | adapted | The employer's instructions also win, and come first. |
 | Workflow: all eight rules | kept | The working method is the point of the policy. The rule on company repositories says where a repository's own conventions come first. |
@@ -173,7 +179,7 @@ over rule by rule. "Kept" means the text is identical.
 | This computer: Local servers | kept | |
 | This computer: Untrusted code and models | adapted | The isolated place must be one the employer allows. |
 | Code: all six rules | kept | They apply to the owner's own projects; the rule on company repositories covers the rest. |
-| (not in v6) Work rules | new | Employer first, approved tools only, company data stays at work, tiers, managed settings, what is already here stays, and company repositories. Each one is a constraint of a managed work machine that a personal machine does not have. |
+| (not in v7) Work rules | new | Employer first, approved tools only, company data stays at work, tiers, managed settings, what is already here stays, and company repositories. Each one is a constraint of a managed work machine that a personal machine does not have. |
 
 This template is maintained by hand. When the home policy changes, this file is revised in the
 same step and its version changes in the marker, the heading, and the line at the top.

@@ -19,6 +19,9 @@ Find decisions and gaps that would make the planned outcome wrong, unsafe, or un
    overlapping concerns and prioritize by impact, likelihood, reversibility, and cost of discovering the issue later.
 6. Report blockers, decisions, questions, and advisory improvements separately, with evidence and the
    smallest plan-level correction. State coverage limits and whether the plan is ready for execution.
+7. When plan review runs iteratively, stop after round one once no hard blockers remain (advisory
+   improvements do not trigger a second pass), and hard-cap iterative plan review at two rounds
+   before handing off to the user.
 
 This is a report-only review unless revision is explicitly requested. Do not implement the plan,
 silently change settled product choices, or mistake a code review for a plan review.

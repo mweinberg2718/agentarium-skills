@@ -6,5 +6,7 @@
     of document review from code review.
 - Original design notes:
   - Defined the independent product, architecture, security, and scope pressure-test capability.
+  - December 2026 refinement: a two-round cap on iterative plan review, stopping after round one
+    once no hard blockers remain so that advisory improvements do not trigger another pass.
 
 This skill is an original synthesis; no upstream personas, prompts, scripts, or implementation is vendored.
